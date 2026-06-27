@@ -34,5 +34,3 @@ This project demonstrates an autonomous obstacle avoidance robot using Arduino U
 - C/C++
 - Tinkercad
 
-## 👨‍💻 Author
-Vidhant Bhange
